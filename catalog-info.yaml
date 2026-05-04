@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: bulk-import-gh-test
+  annotations:
+    github.com/project-slug: dzemanov/bulk-import-gh-test
+spec:
+  type: other
+  lifecycle: unknown
+  owner: user:development/guest
